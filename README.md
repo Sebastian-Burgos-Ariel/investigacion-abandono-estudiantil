@@ -14,7 +14,7 @@ Este repositorio centraliza la documentación del estudio, la limpieza y estruct
 
 ---
 
-## 🛠️ Tecnologías y Herramientas
+## Tecnologías y Herramientas
 * **Lenguaje:** Python
 * **Entorno de Desarrollo:** Google Colab / Jupyter Notebook
 * **Análisis y Manipulación de Datos:** Pandas, NumPy
@@ -54,5 +54,5 @@ investigación-abandono-estudiante/
 ---
 
 ## Autoría y Colaboración
-* Sebastián Burgos 
+* **Sebastián Burgos** 
 * **Colaboradores :** Cabrera Juan - Bonifacio Paola - Millan Marcela - Benitez Fidel
