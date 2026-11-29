@@ -54,5 +54,5 @@ investigación-abandono-estudiante/
 ---
 
 ## Autoría y Colaboración
-* **Desarrollo del repositorio, análisis en Python, modelado y aplicación web:** Sebastián Burgos Ariel
+* Sebastián Burgos 
 * **Colaboradores :** Cabrera Juan - Bonifacio Paola - Millan Marcela - Benitez Fidel
